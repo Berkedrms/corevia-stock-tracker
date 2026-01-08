@@ -1,4 +1,4 @@
-# Pembe Stok Takip - GitHub Repo
+# Stok Takip - GitHub Repo
 
 **Kısa:** Masaüstü stok takibi uygulaması (Zara, Bershka, Pull&Bear, Stradivarius). Kullanıcıların kendi bilgisayarında çalıştırabilecekleri şekilde paketlenmiştir. Tray, çoklu ürün, beden filtresi, sesli alarm, kaydet/yükle özellikleri var.
 
