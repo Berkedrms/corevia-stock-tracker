@@ -68,3 +68,5 @@ Bu araç **kişisel kullanım** için hazırlanmıştır. Markaların kullanım 
 2. "Listeye Ekle" -> etiket ver, beden seç (opsiyonel).
 3. Uygulama arka planda tray'de çalışır. Stok gelince bildirim ve (opsiyonel) sesli alarm verir.
 4. Kaydet ile products.json dosyasına kaydedip daha sonra Yükle ile tekrar içe aktarabilirsin.
+
+Released under the [MIT License](LICENSE).
