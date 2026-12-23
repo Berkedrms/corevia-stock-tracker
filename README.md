@@ -1,4 +1,15 @@
-# Stok Takip - GitHub Repo
+# Corevia Stock Tracker
+
+**A desktop app that tells you when your size is back in stock.** Supports Zara, Bershka, Pull&Bear and Stradivarius product links.
+
+- Watch several products at once and pick the sizes you want
+- Runs in the system tray, with a notification and an optional sound
+- Check every 30, 45, 60 or 120 seconds
+- Save your list and load it later
+
+Built by [Berke Durmuş](https://github.com/Berkedrms) · Python, PySide6. The setup guide below is in Turkish.
+
+---
 
 **Kısa:** Masaüstü stok takibi uygulaması (Zara, Bershka, Pull&Bear, Stradivarius). Kullanıcıların kendi bilgisayarında çalıştırabilecekleri şekilde paketlenmiştir. Tray, çoklu ürün, beden filtresi, sesli alarm, kaydet/yükle özellikleri var.
 
@@ -17,8 +28,8 @@ Bu araç **kişisel kullanım** için hazırlanmıştır. Markaların kullanım 
 1. Repo klonla / zip aç:
 
    ```bash
-   git clone <repo-url>
-   cd stock-tracker
+   git clone https://github.com/Berkedrms/corevia-stock-tracker.git
+   cd corevia-stock-tracker
    ```
 
 2. Virtualenv oluştur (önerilen):
@@ -37,19 +48,16 @@ Bu araç **kişisel kullanım** için hazırlanmıştır. Markaların kullanım 
 
 4. Uygulamayı çalıştır:
 
-   **Windows - Kolay Yol (Önerilen):**
-   - `ÇALIŞTIR.bat` dosyasına çift tıklayın
-   
    **Windows - PowerShell:**
    ```powershell
-   cd stock-tracker
+   cd corevia-stock-tracker
    .\venv\Scripts\Activate.ps1
    python stock_tracker.py
    ```
    
    **Windows - CMD:**
    ```cmd
-   cd stock-tracker
+   cd corevia-stock-tracker
    venv\Scripts\activate.bat
    python stock_tracker.py
    ```
